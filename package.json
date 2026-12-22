@@ -1,0 +1,19 @@
+{
+  "name": "firstlight-docs",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "test": "node --test checks/sample.test.mjs",
+    "probe": "node checks/probe.mjs",
+    "auditlog": "node checks/audit.mjs"
+  },
+  "dependencies": {
+    "@future-agi/omega-core": "1.9.0",
+    "@future-agi/omega-memory": "1.9.0",
+    "@future-agi/omega-sdk": "1.9.0"
+  }
+}
